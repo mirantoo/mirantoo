@@ -14,11 +14,8 @@
 
 <br>
 
-<p align="center"><img src="images/banner.svg" width="100%" alt="Thanks for stopping by."></p>
+<p align="center"><a href="https://nyavomiranto.vercel.app/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chat-dark.svg"><img src="images/chat-light.svg" alt="Is Miranto available? Yes, right away. Full-time or freelance, remote or on site in Madagascar. What has he built that matters? Solar quotes used to take several days. With his app: 3 minutes."></picture></a></p>
 
-<p align="center">Have a look at my portfolio: <a href="https://nyavomiranto.vercel.app">https://nyavomiranto.vercel.app</a></p>
+<p align="center"><a href="https://nyavomiranto.vercel.app/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ask-dark.svg"><img src="images/ask-light.svg" alt="Ask my assistant your question, on my portfolio"></picture></a></p>
 
-<p align="center">
-  <a href="mailto:nyavomiranto@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/gmail-dark.svg"><img src="images/gmail-light.svg" alt="Gmail"></picture></a>
-  <a href="https://www.linkedin.com/in/ny-avo-andrianirina-miranto-6708b2336"><picture><source media="(prefers-color-scheme: dark)" srcset="images/linkedin-dark.svg"><img src="images/linkedin-light.svg" alt="LinkedIn"></picture></a>
-</p>
+<p align="center"><a href="mailto:nyavomiranto@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ny-avo-andrianirina-miranto-6708b2336">LinkedIn</a></p>
